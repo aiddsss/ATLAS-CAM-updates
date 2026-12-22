@@ -1,11 +1,11 @@
 {
- "version": "1.0.1",
- "notes": "- ATLAS CAM now finds its own updates. When one is ready, a button shows at the top right\n- Your open job comes back after an update, with any changes you haven\u2019t saved\n- New Settings page: Updates",
- "pub_date": "2026-12-22T08:44:25Z",
+ "version": "1.0.2",
+ "notes": "- Every shape now selects and moves by itself, even one inside another. Only grouped shapes move together.\n- Align like Illustrator: with several shapes selected, click one again. It goes bold and stays put while the others line up with it.\n- New Edit toolpath button. If the selection has several toolpaths, it shows how they differ and asks which one to edit.\n- New Pen Marking toolpath. The spindle stays off.\n- Toolpaths only go on what's selected. The buttons are grey until something is, and \"What to cut\" is gone.\n- Turn shapes by dragging just outside a corner, with the angle shown as you go. Hold Shift for set angles. The angles and distance are in Settings.\n- Transform shows the total angle, and takes amounts like +1 or -1. Tab goes from X to Y, and from width to height.\n- Sheet setup always shows the same boxes and buttons, with a new tick box for zero at the bottom or top of the plate.\n- Layer rules have a Choose button for picking a saved strategy, and always use its latest version.\n- The Toolpaths panel shows the figures for the selected toolpath, and folds away when there isn't one.\n- Transform, Align and Pathfinder are one panel, and Layers can be dragged above it.\n- Autosave every 10 minutes, which can be changed in Settings. Each export also saves the job next to the G-code.\n- Help has a new search: Find a feature, or Ctrl+F.\n- The Sheets menu and the Setup sheet button are gone. Setup sheets still print from the File menu.",
+ "pub_date": "2026-12-22T12:27:45Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHM3ZjFMRzdwZVkxNzZjcnFGbGZ6d0xleTEyVk1sempCbVVQeE9kN2htYTBJK3ZwRlVQeHNELzlmaXZUMWVhd0Rsd0NLc01BakFIMlFIY2dTMWFXMmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI5MDYwCWZpbGU6QVRMQVMgQ0FNXzEuMC4xX3g2NC1zZXR1cC5leGUKS2dLVDZWaHd4cHFwUFNjbnBGektOR2JGd3owdXN0WXE5Wmg0TEtPS3V2c1FvbHNkRTY5S01MMFhnK1lmMmpoZE4rZEJla0dFYUxvVVBNMHRxQW9UQ0E9PQo=",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.1/ATLAS-CAM-1.0.1-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGhVdUpOZDk2MXFWeTcrL3k2SHI3anUyamFGQS9lTFl1alhWM2N3U2pCcXd3UTZBemFPeXpCRVJ2L0pJcTU3cUtDVHJzSDNCWS9raWk2SkR3ZnZIZEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQyNDU4CWZpbGU6QVRMQVMgQ0FNXzEuMC4yX3g2NC1zZXR1cC5leGUKSHNXaHFkbk1EOStWL1BvTDIxQXlGbzNOb1Y3bk11VThEeE9TMlRMRys1T2hFS0dQMTBUSTRRclJhRGMvdXdCV2FIYnV1UHRTN1RXMGlhcWVDN295QlE9PQo=",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.2/ATLAS-CAM-1.0.2-update.exe"
   }
  }
 }
