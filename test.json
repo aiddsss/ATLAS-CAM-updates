@@ -1,11 +1,11 @@
 {
- "version": "1.0.4",
- "notes": "- Move where the tool goes in and out: pick Edit entry and exit on the left (E), then drag In or Out anywhere along the cut.\n- Double-click or right-click an In or Out to change its type, ramp angle, the angle it comes in at, and how it leaves. For one shape or the whole toolpath.\n- Exits have their own type now: same as entry, straight line, arc or none.\n- Each kind of toolpath has its own colour, with male and female Router Offset different. Change them in Settings, Display.\n- Entry and exit lines are dark grey, and their colour can be changed too.\n- Shapes are black until you highlight them, then blue for male or red for female.\n- The tool width is more solid. The middle line and arrows only show when you're zoomed in past 50%. Both can be changed in Settings, Display.\n- Drill holes show on the drawing at the size of the drill.\n- Order window: dragging picks up the whole box. The Strategy tab is gone, so drag toolpaths in the middle instead.\n- Order window: new Reset and Save as default buttons under the priority order. Settings, Cutting order can save one for each material.\n- Order subpaths: tick it to open a toolpath and drag its shapes into order, with a view of the sheet below that you can zoom and move.\n- Simulate: a tool with no coating is one even carbide colour, with no black tip.",
- "pub_date": "2026-12-22T19:52:51Z",
+ "version": "1.0.5",
+ "notes": "- Entries and exits now show on the drawing at the full width of the tool: entries nearly black, exits grey. You can see them at any zoom.\n- Edit entry and exit: grab the dark or grey piece itself and drag it along the cut. It moves as one piece and follows corners.\n- Double-click or right-click the piece to change its type, ramp angle and the angle it comes in at.\n- Entries and exits each have their own colour in Settings, Display.",
+ "pub_date": "2026-12-22T20:10:24Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHAvUVNaNkZ5alhOYkhoRWl4cDhydXdIZnZ5VjVHcGJ2d2RldW93Y3p1RzRTSDJuSUtmUklVMU9xcmszYjFRVEdVVmtHdnJJN1VaZEgzVXpDNzRQVkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY5MTY1CWZpbGU6QVRMQVMgQ0FNXzEuMC40X3g2NC1zZXR1cC5leGUKdmdWcys3Rm41Mjc2aDVobG1Gb1JtTEJNOWRLVSsvT1lIS091bGJOVG9nWmJHYUJZOG8vMlcrU05yL2hmYXBmSkdjdkRSTkhvWnVlWmFxZlVEUm1HQWc9PQo=",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.4/ATLAS-CAM-1.0.4-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGtBenRrb0llZFMzOFM0UWw1Y3ZBQjdmUzk0MjZmOXFLSU1xWHMrNzExb0RvN2czNVBuS0E4eCs1RGUxZy9pcWZCRDRSeTU4cXhDWVppZzZZMGxacWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMjE3CWZpbGU6QVRMQVMgQ0FNXzEuMC41X3g2NC1zZXR1cC5leGUKYkxxYzI5b0FmdFJlWHhKOWI0cGVKMVZYUFEyVzBab3BGVW9lMGFkUE1vd214TERyUjJoR1ZKd1FWeDFFZXRRSEhoc2I0RzhNblJVZExKOEVJd1JWQUE9PQo=",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.5/ATLAS-CAM-1.0.5-update.exe"
   }
  }
 }
