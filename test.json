@@ -1,0 +1,11 @@
+{
+ "version": "1.0.1",
+ "notes": "- ATLAS CAM now finds its own updates. When one is ready, a button shows at the top right\n- Your open job comes back after an update, with any changes you haven\u2019t saved\n- New Settings page: Updates",
+ "pub_date": "2026-12-22T08:44:25Z",
+ "platforms": {
+  "windows-x86_64": {
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHM3ZjFMRzdwZVkxNzZjcnFGbGZ6d0xleTEyVk1sempCbVVQeE9kN2htYTBJK3ZwRlVQeHNELzlmaXZUMWVhd0Rsd0NLc01BakFIMlFIY2dTMWFXMmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI5MDYwCWZpbGU6QVRMQVMgQ0FNXzEuMC4xX3g2NC1zZXR1cC5leGUKS2dLVDZWaHd4cHFwUFNjbnBGektOR2JGd3owdXN0WXE5Wmg0TEtPS3V2c1FvbHNkRTY5S01MMFhnK1lmMmpoZE4rZEJla0dFYUxvVVBNMHRxQW9UQ0E9PQo=",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.1/ATLAS-CAM-1.0.1-update.exe"
+  }
+ }
+}
