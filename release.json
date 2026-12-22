@@ -1,11 +1,11 @@
 {
- "version": "1.0.1",
- "notes": "- ATLAS CAM now finds its own updates. When one is ready, a button shows at the top right\n- Your open job comes back after an update, with any changes you haven\u2019t saved\n- New Settings page: Updates",
- "pub_date": "2026-12-22T08:44:25Z",
+ "version": "1.0.5",
+ "notes": "- Entries and exits now show on the drawing at the full width of the tool: entries nearly black, exits grey. You can see them at any zoom.\n- Edit entry and exit: grab the dark or grey piece itself and drag it along the cut. It moves as one piece and follows corners.\n- Double-click or right-click the piece to change its type, ramp angle and the angle it comes in at.\n- Entries and exits each have their own colour in Settings, Display.",
+ "pub_date": "2026-12-22T20:10:24Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHM3ZjFMRzdwZVkxNzZjcnFGbGZ6d0xleTEyVk1sempCbVVQeE9kN2htYTBJK3ZwRlVQeHNELzlmaXZUMWVhd0Rsd0NLc01BakFIMlFIY2dTMWFXMmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI5MDYwCWZpbGU6QVRMQVMgQ0FNXzEuMC4xX3g2NC1zZXR1cC5leGUKS2dLVDZWaHd4cHFwUFNjbnBGektOR2JGd3owdXN0WXE5Wmg0TEtPS3V2c1FvbHNkRTY5S01MMFhnK1lmMmpoZE4rZEJla0dFYUxvVVBNMHRxQW9UQ0E9PQo=",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.1/ATLAS-CAM-1.0.1-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGtBenRrb0llZFMzOFM0UWw1Y3ZBQjdmUzk0MjZmOXFLSU1xWHMrNzExb0RvN2czNVBuS0E4eCs1RGUxZy9pcWZCRDRSeTU4cXhDWVppZzZZMGxacWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMjE3CWZpbGU6QVRMQVMgQ0FNXzEuMC41X3g2NC1zZXR1cC5leGUKYkxxYzI5b0FmdFJlWHhKOWI0cGVKMVZYUFEyVzBab3BGVW9lMGFkUE1vd214TERyUjJoR1ZKd1FWeDFFZXRRSEhoc2I0RzhNblJVZExKOEVJd1JWQUE9PQo=",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.5/ATLAS-CAM-1.0.5-update.exe"
   }
  }
 }
