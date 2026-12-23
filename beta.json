@@ -1,0 +1,11 @@
+{
+ "version": "1.0.7+9",
+ "notes": "- Router Offset: a Linear ramp exit now slopes up to the top of the sheet as it leaves, over the Exit length. It used to leave level, at full depth.\n- This changes the G-code of any toolpath or strategy that already had that exit, called Straight line before 1.0.7h. The other exits cut the same as before.\n- The Exit length bubble has a side view that shows how steep the way out is.\n- The router hasn't cut a Linear ramp exit yet, so try it on scrap first.",
+ "pub_date": "2026-12-23T14:31:08Z",
+ "platforms": {
+  "windows-x86_64": {
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHV6dE41YmZWbVljMFJGa3hPMWRwSFNUZmVNMmh4SmVLNGxEMjNLYmlSWVRCTHdGL2VianN3OTRENXRrVEZWZXF5eEtkUWljTkNDSVl4TDE1NUZCVFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2MjYyCWZpbGU6QVRMQVMgQ0FNXzEuMC43KzlfeDY0LXNldHVwLmV4ZQpKM0RJL29kWGtITlc2NlBZQVZqT0Y3aU5wcVF6MVk0WWFtNklETWIzdXhGQnRRNjJudHhWLy9DWmEwSVpGenZ3TzhDNndRbTYwbkJIV29LM2xxaE1BQT09Cg==",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7i/ATLAS-CAM-1.0.7i-update.exe"
+  }
+ }
+}
