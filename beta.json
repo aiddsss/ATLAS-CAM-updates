@@ -1,11 +1,11 @@
 {
- "version": "1.0.8+2",
- "notes": "- Router Offset: a plus Offset now leaves material on every edge, holes too, so you can rough with 0.2 and finish at 0 on a part with holes. In 1.0.8a it made the holes too big.\n- Router Offset: a minus Offset cuts into the part, on outlines and holes.\n- If you saved a minus Offset for holes in 1.0.8a, change it to a plus.\n- Router Offset: the warning about outlines and holes is gone, as it isn't needed any more.",
- "pub_date": "2026-12-23T20:08:58Z",
+ "version": "1.0.9",
+ "notes": "- Every window now has the same look as Router Offset: the other toolpaths, Tools, Materials, Settings, Export and all the smaller ones.\n- A small 1 and 2 by the X of each window. 2 is the new look, 1 is how it was before. Each window remembers which you picked.\n- Island Fill, Hatch Fill, Engraving, Drill Centers and Pen Marking work like Router Offset: the big tool, Tab and the arrow keys, explanations in a bubble, and the tool glows yellow when something needs a look.\n- Lists that drop down look like the main menu everywhere, including Plate, the panels on the right and Simulate.\n- Buttons, boxes and lists match in the whole program.\n- The explanation settings are under their own heading in Settings, Toolpath window.\n- The G-code is the same as in 1.0.8b.",
+ "pub_date": "2026-12-23T20:28:18Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGk3V1lDUEpCUUk1VXV3L1VQNjZjMGg5WVcwTFl3MUpxVnJZOWN0MHBmSG5vV2x2a1UwaTYvdnM4Q1BlUmNGL1VpdW56Qks1UDYzL3hjWjlwSjRxRGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU2NTMyCWZpbGU6QVRMQVMgQ0FNXzEuMC44KzJfeDY0LXNldHVwLmV4ZQpRbTBaTk9tUGpPVGQxMGU5YmNJaUNSRXpEOUxiYy9NRUg4aUNIdXA1dW1RM0hNY2tFU3hQMEQyK2crWTgvdzRodm1QYnY3bnc0Y3IxemZ5TVhReFJCZz09Cg==",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.8b/ATLAS-CAM-1.0.8b-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHVMVktHcU9TRW1tWHprc0F6dnIvRGgvdWl3c21pYUR5NlNsU0tyK25oV0dLK3V3WWlETUhGME54bUFaUW5XR3g3OVF3a09CVjVnYzRnM25aMUVjeUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU3NjkyCWZpbGU6QVRMQVMgQ0FNXzEuMC45X3g2NC1zZXR1cC5leGUKdCtKT2VRNmhoc2N5UWRadDNTbFo1UlQvMjRUc3VmRVY1bEN6Z3UyMkdGOEN2VXJMdGR1cUFYbTVNd3JFVjBJTjBUZThTVEpSMy9CKzUzRWZBWEMwQ1E9PQo=",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.9/ATLAS-CAM-1.0.9-update.exe"
   }
  }
 }
