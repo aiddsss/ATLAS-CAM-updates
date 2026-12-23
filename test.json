@@ -1,11 +1,11 @@
 {
- "version": "1.0.7+5",
- "notes": "- Simulate has the same light background as the drawing, and a big title at the top.\n- Playing speed is a slider at the bottom right, with stops at 1, 2.5, 5, 10, 15 and 20. The stops can be changed in Settings, Simulate.\n- Playing starts as the first tool is picked up, instead of 15 seconds before.\n- The back, play and skip buttons are bolder and bright white, and so are the words in the other buttons.\n- View is a small screen picture now, and the sheet button only shows the sheet's name and material.\n- The titles in the box at the top are centred over their values, and the black line goes round the box.",
- "pub_date": "2026-12-23T12:39:05Z",
+ "version": "1.0.7+6",
+ "notes": "- There's an update button at the top left, next to the windows button. A green dot means this is the newest version, and yellow means a new one is ready. Click it to look for an update.\n- After an update, ATLAS CAM opens again on the same screen and the same size. This starts with the update after this one.\n- In Simulate, the back arrow and the play buttons are black with no box round them.\n- In Simulate, the play buttons are closer to the timeline, and the speed slider is further from the edge.",
+ "pub_date": "2026-12-23T12:56:03Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGlHVU9qemtBNnUxQ3d2MXBQM3NxSlV6SnhvUmx4QUdJbWxqU09lQTVjVkx4ck80VkNuWDJlNmtMZ0tlNGZUbVpFR3kyTE51cFFGN1NjdC83enlTL3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI5NTQwCWZpbGU6QVRMQVMgQ0FNXzEuMC43KzVfeDY0LXNldHVwLmV4ZQpwbFZ5TmNmWVFhNzdTWTV5clpIQXpWU0pINHRaOEh6Y2hxYTlsVHVxOUQvV2ZGTjRwUWw3VlBJVGhuL1FzWm9vSDR5bW1zNDdYaHBYVFB6bzlNd1pCQT09Cg==",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7e/ATLAS-CAM-1.0.7e-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGhNSzVseEYySW5aWkhOVGpPakVyWUxtRlZOVFltR09MU2tZT0xhMjk2cmtLWjRsTkVpd1F5OUtwZkJaQnNVOFJTM08venhiWmxINjAxV0FlaTVxSXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMwNTU4CWZpbGU6QVRMQVMgQ0FNXzEuMC43KzZfeDY0LXNldHVwLmV4ZQpOY1RvbFVBYTh6Z214Wm5LdEVwVFQrNmx2bzR6Uyt3eFBMR3VrZ0VYZ0lWTHRPU0RhTlJKMVU1OFNDVjd6ZzBoMVBLNGd0eE02QytxZzl0N0VpUk5DUT09Cg==",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7f/ATLAS-CAM-1.0.7f-update.exe"
   }
  }
 }
