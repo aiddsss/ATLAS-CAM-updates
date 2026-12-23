@@ -1,11 +1,11 @@
 {
- "version": "1.0.8+1",
- "notes": "- Router Offset: when something needs a look, the picture of the tool now glows yellow. Point at the tool to read what it is. The yellow triangle is gone.\n- Router Offset: a new lead-in is 3 times the tool's diameter, to the nearest 5 mm. This makes the ramp shorter and steeper than before, so check it before you cut. Strategies with their own length, and jobs you've already saved, keep theirs.\n- Router Offset: new Offset under Depth Per Pass, for each tool. Plus moves the path outwards and minus moves it inwards, the same for male and female. It isn't there for Engrave.\n- Router Offset: Offset glows yellow if it's over 10 mm, or if it would cut into the part where one toolpath cuts outlines and holes. Point at it to read why.\n- Router Offset: the Depth heading is now called Pass.\n- Router Offset: click the blue dot beside \"settings changed\" to put everything back to how the strategy has it.\n- Router Offset: the words and the blue dot are centred in the buttons.\n- Settings, Toolpath window: change how long a new lead-in is, and when to warn about an offset.",
- "pub_date": "2026-12-23T20:01:15Z",
+ "version": "1.0.8+2",
+ "notes": "- Router Offset: a plus Offset now leaves material on every edge, holes too, so you can rough with 0.2 and finish at 0 on a part with holes. In 1.0.8a it made the holes too big.\n- Router Offset: a minus Offset cuts into the part, on outlines and holes.\n- If you saved a minus Offset for holes in 1.0.8a, change it to a plus.\n- Router Offset: the warning about outlines and holes is gone, as it isn't needed any more.",
+ "pub_date": "2026-12-23T20:08:58Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNG50eGVrcjRSQ0lWRXgyOTdaSVlOeld1alhXYzhqMUVULzJpZm53U1BqMHJva3ptUDVpeXErTTFCZ3Q2MkZaeXJnM3RrelNITXM5cXhKL3ZRdDNjUEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU2MDcwCWZpbGU6QVRMQVMgQ0FNXzEuMC44KzFfeDY0LXNldHVwLmV4ZQozK1lqQ1RSZUtjKzc2MmZxdTZ4THJKMWVvUURKTzM2b0lqckhNb0Q4VUtvT2RtbTArT3ZTSWJENTBGUnFwTHp1bDl2RFAvNUJjTWRSNWhDQjNJRU5DZz09Cg==",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.8a/ATLAS-CAM-1.0.8a-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGk3V1lDUEpCUUk1VXV3L1VQNjZjMGg5WVcwTFl3MUpxVnJZOWN0MHBmSG5vV2x2a1UwaTYvdnM4Q1BlUmNGL1VpdW56Qks1UDYzL3hjWjlwSjRxRGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU2NTMyCWZpbGU6QVRMQVMgQ0FNXzEuMC44KzJfeDY0LXNldHVwLmV4ZQpRbTBaTk9tUGpPVGQxMGU5YmNJaUNSRXpEOUxiYy9NRUg4aUNIdXA1dW1RM0hNY2tFU3hQMEQyK2crWTgvdzRodm1QYnY3bnc0Y3IxemZ5TVhReFJCZz09Cg==",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.8b/ATLAS-CAM-1.0.8b-update.exe"
   }
  }
 }
