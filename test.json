@@ -1,11 +1,11 @@
 {
- "version": "1.0.7",
- "notes": "- A simpler screen. The menus, search and window buttons share one bar at the top, and the bottom bar is gone.\n- Each job opens in its own tab. Drag tabs to reorder them, and close them with the cross. Closing one with unsaved changes asks first.\n- The tool bar on the left is darker, has no gaps and shows fewer tools. Choose which ones in Settings, Tools on the left.\n- The Sheet tool is now at the top left. Add sheet is in its panel.\n- All toolpaths, Snap, Tool width, 2D, 3D and Simulate float over the drawing.\n- Point at the left edge of the panels on the right and click the arrow to slide them away. The small arrow on the right brings them back.\n- New Simulate screen. The slider shows each toolpath in its own colour, with a gap where the tool changes.\n- Copy shapes from one job and paste them into another.\n- After an update or a crash, every open job comes back, not just one.",
- "pub_date": "2026-12-23T09:40:08Z",
+ "version": "1.0.7+1",
+ "notes": "- The main buttons are at the very top, in the middle of the window, with each section's name centred over it.\n- File, Edit, Object, Toolpaths, View and Help are in the three-line button next to ATLAS CAM.\n- Settings is the big cog at the bottom left.\n- The frame is a plain dark grey, with white words and pictures, and bold white lines round the drawing.\n- Each open job is a card at the top left of the drawing.\n- One arrow on the edge of the right-hand panels hides them and brings them back.\n- F9 turns tool width on and off, and F10 does the same for snap. Both keys can be changed in Settings, Keys and mouse.\n- The buttons over the drawing are gone. 2D, 3D and Simulate are in the menu under View, and which toolpaths show is in Settings, Display.\n- The search bar is gone from the top. Ctrl+F still finds a feature.",
+ "pub_date": "2026-12-23T11:36:17Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGpIemRVSTVaS21IY3hkNithSW1aV205V3dNZXFKWnV2bEY1OUxiUlpsZ1ZxODd2TmVBTEx6dHlnWEpGSFlzOWxGMTJxcE9pZVJoUGp2MlllU2dTendBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE4Nzk4CWZpbGU6QVRMQVMgQ0FNXzEuMC43X3g2NC1zZXR1cC5leGUKRXRKRUJMd1RSQjVENFV5VUpGWk9ZK01nSk5MUW1RYllwOHpVRmFJQ1ZhZ3hDTFZ4enNRaVhiSGRocHZHYVdnM2pUaVBQWTNWc1VYRkErRy9yUitTQ2c9PQo=",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7/ATLAS-CAM-1.0.7-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGp1SkxMd2ErL3Jtd21HTGlPL1lwY2hVUmRlK3BUUW9iMGZzZG51RlY4NHhjSTNFQ3VNTXB4cVAxN3JPbzhGVVVITDh4aGtXdkNMZVFpSUNyLzMvc0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1NzcyCWZpbGU6QVRMQVMgQ0FNXzEuMC43KzFfeDY0LXNldHVwLmV4ZQpMTjJQQWttUW5Ic0Q2ZUduZTY2Y2VPUWhucHBHeGordXg1RmlsYUloc2FWOFlqc1Z0T3p2TTJyWEpRelV1b0pFbVhTdDBNWTkvM2F1aHVxWVBDSTREQT09Cg==",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7a/ATLAS-CAM-1.0.7a-update.exe"
   }
  }
 }
