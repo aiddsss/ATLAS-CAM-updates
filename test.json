@@ -1,11 +1,11 @@
 {
- "version": "1.0.7+1",
- "notes": "- The main buttons are at the very top, in the middle of the window, with each section's name centred over it.\n- File, Edit, Object, Toolpaths, View and Help are in the three-line button next to ATLAS CAM.\n- Settings is the big cog at the bottom left.\n- The frame is a plain dark grey, with white words and pictures, and bold white lines round the drawing.\n- Each open job is a card at the top left of the drawing.\n- One arrow on the edge of the right-hand panels hides them and brings them back.\n- F9 turns tool width on and off, and F10 does the same for snap. Both keys can be changed in Settings, Keys and mouse.\n- The buttons over the drawing are gone. 2D, 3D and Simulate are in the menu under View, and which toolpaths show is in Settings, Display.\n- The search bar is gone from the top. Ctrl+F still finds a feature.",
- "pub_date": "2026-12-23T11:36:17Z",
+ "version": "1.0.7+2",
+ "notes": "- The lines round the drawing are black instead of white, and the one above the Settings cog is gone.\n- The main buttons sit lower, under the row with ATLAS CAM and the window buttons.\n- The white lines between the main buttons have rounded ends.\n- Each open job's card has rounded bottom corners and no border.\n- The Settings cog is smaller.",
+ "pub_date": "2026-12-23T11:50:45Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGp1SkxMd2ErL3Jtd21HTGlPL1lwY2hVUmRlK3BUUW9iMGZzZG51RlY4NHhjSTNFQ3VNTXB4cVAxN3JPbzhGVVVITDh4aGtXdkNMZVFpSUNyLzMvc0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1NzcyCWZpbGU6QVRMQVMgQ0FNXzEuMC43KzFfeDY0LXNldHVwLmV4ZQpMTjJQQWttUW5Ic0Q2ZUduZTY2Y2VPUWhucHBHeGordXg1RmlsYUloc2FWOFlqc1Z0T3p2TTJyWEpRelV1b0pFbVhTdDBNWTkvM2F1aHVxWVBDSTREQT09Cg==",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7a/ATLAS-CAM-1.0.7a-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHVMZ2p1MHZNMWpGaU9zTU1jeVVNSWxJZU5pbk9wMFpacWJ1akFPTkJDMldKMkpFZXZBSCtWbS94YUhMcG5UYkEvUnNTenRIVmxNR2RjU1pYRVNNREE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI2NjQwCWZpbGU6QVRMQVMgQ0FNXzEuMC43KzJfeDY0LXNldHVwLmV4ZQpyaXVyNWRXZGZaZGNseVp6Qm5wQ0J1RTEvS1JnMXhzaHlYbWpvYmZYcU0vcHU2dUtOaXZqQ05IV1FLMWloLzVUY0NvTlVxK25YVGUxWXFyWUk3QnlEZz09Cg==",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7b/ATLAS-CAM-1.0.7b-update.exe"
   }
  }
 }
