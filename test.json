@@ -1,11 +1,11 @@
 {
- "version": "1.0.7+3",
- "notes": "- The main buttons spread across the whole width of the window, with their headings in capitals.\n- Open jobs are along the very top, next to the three-line button.\n- The drawing has a light background, with bright white sheets and a faint red outline round each. All three colours are in Settings, Display.\n- The drawing tools have more room between them, with a line between each group.\n- The tool you're using is a bit bigger and glows, instead of having a box round it.",
- "pub_date": "2026-12-23T12:08:50Z",
+ "version": "1.0.7+4",
+ "notes": "- A new windows button next to the three lines lists every open job. Click one to go to it, or its cross to close it. The job cards along the top are gone.\n- Both menus close by themselves when the pointer leaves them.\n- Moving between File, Edit, Object and the rest changes the list straight away.\n- The black line only goes round the drawing, with a break for the button that hides the panels.\n- The frame is a darker grey.",
+ "pub_date": "2026-12-23T12:22:11Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGpNVWNYc0JoVncyOHV6Wlpwd3ZVVmJ6NmFnb1JuU3F6WkgydWF1YjJ4RlJoSjc2eWw1RDFxaTg5QmJHdVU0amYxK2pTTm82c0RrVWZvViszT3VjL2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI3NzIyCWZpbGU6QVRMQVMgQ0FNXzEuMC43KzNfeDY0LXNldHVwLmV4ZQo4dmc1dmx1WDgrVVN1U005SmdkMUpTSDRwVkltNEtWdS9qN1FIUi9xNWwva2c3aFRNRUV4VEdyclc4OVZxdkpkZDBPQ1ZXWnpWVS9HOWk5L21HSVFEZz09Cg==",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7c/ATLAS-CAM-1.0.7c-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGsweXl6YllCQ2tCbTQrTk5sdjBiaUIvZmFhdGpJQXlKUVVHZVJZSllRUE0yR1BUUDlCR3VmOEgzM3RML29KYlJPTDRwemZvZUh4dWVCbWE5am96ZHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4NTI0CWZpbGU6QVRMQVMgQ0FNXzEuMC43KzRfeDY0LXNldHVwLmV4ZQpMVFhGU3hYdEk3MXJhTUl5ZHZxNTNTZEF2UjQxOGFhTmVCcWF5aWdiUE9yZFFINVBBM3pyZ0RtTU5KVXZLUE1DWlQ0S3BQU1FzdTlua3hnQjdETytEQT09Cg==",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7d/ATLAS-CAM-1.0.7d-update.exe"
   }
  }
 }
