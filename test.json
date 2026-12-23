@@ -1,11 +1,11 @@
 {
- "version": "1.0.7+7",
- "notes": "- Sheet Tool is now Plate, with a new picture.\n- Click Plate and its settings slide down from the top bar: name, size, material, thickness, zero, and the buttons. They stay in the middle of the drawing when the right-hand panels move, and the panels no longer open by themselves.\n- With Plate on, drag on an empty space to draw a new sheet, or double-click to put one there.\n- A new sheet gets the material and thickness most of your sheets have. Settings, Sheets can change that to the last one you made.\n- Add Sheet and Duplicate no longer land on top of another sheet.\n- Router Offset has a new design to try. Switch between 1 (the old one) and 2 (the new one) at the top of its window.",
- "pub_date": "2026-12-23T13:20:35Z",
+ "version": "1.0.7+8",
+ "notes": "- Router Offset has its new window. The 1 / 2 switch and the old design are gone.\n- Material and thickness are one drop-down: point at a material and its thicknesses open beside it. Strategy is next to it.\n- The tool's name is over its picture. Click it to pick another tool, in the same place.\n- Stay on a setting for 3 seconds and a bubble explains it. Settings, Toolpath window has the time, and can turn it off.\n- Exit type is under the entry, in Simple too: None, Same as entry, Linear ramp, Arc or Straight plunge.\n- A ramp is set by its lead-in length, in mm. Settings, Toolpath window can bring back setting it by angle.\n- Existing toolpaths and strategies cut the same as before.",
+ "pub_date": "2026-12-23T14:25:12Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHY4SnRvSzE1SUg4V09VMDZ0d3d0dGZpY3hiRmg4eStTSUVEcXVnV2t0Q3dIQk1NdzNnVHVmbWNMa0duM3lDK25GY3BhWE5vNExNb3luWmVsbnc0WEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMyMDI4CWZpbGU6QVRMQVMgQ0FNXzEuMC43KzdfeDY0LXNldHVwLmV4ZQpUVUwwMHVkaEQwcm9wMGZ5L1JMbkNZcjg5OHhhZzkweStXb2pZRTdZR296S3k5RHN2czRDTzFHS042N3IwUmhWRWF5dW4yaE4yaXNHYVc3eG9yZFhCUT09Cg==",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7g/ATLAS-CAM-1.0.7g-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHFaNUo2SXdRSUlnWlpEMDdPbE9hdGw1RHNUajhNUHB3TWtFV1VCOW5ZeWV0dC8wR01KT0Z5bEF3UXlLVVVTZWZTZ2hFTTJ5d05EUzFFWFZaMVVMT0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1OTA2CWZpbGU6QVRMQVMgQ0FNXzEuMC43KzhfeDY0LXNldHVwLmV4ZQpEN2J0OVZISkcyRFdhMTBvemJ0d2dDSCt5Vk5ibFFDenU4M1FyVUVXNGQ1bzY1aTFyVVlVYytXQVpDdGNEQ3kxc3NQUWE5dDFuNUd0d3V3dW9WVWpDZz09Cg==",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7h/ATLAS-CAM-1.0.7h-update.exe"
   }
  }
 }
