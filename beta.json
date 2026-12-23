@@ -1,11 +1,11 @@
 {
- "version": "1.0.7+9",
- "notes": "- Router Offset: a Linear ramp exit now slopes up to the top of the sheet as it leaves, over the Exit length. It used to leave level, at full depth.\n- This changes the G-code of any toolpath or strategy that already had that exit, called Straight line before 1.0.7h. The other exits cut the same as before.\n- The Exit length bubble has a side view that shows how steep the way out is.\n- The router hasn't cut a Linear ramp exit yet, so try it on scrap first.",
- "pub_date": "2026-12-23T14:31:08Z",
+ "version": "1.0.8",
+ "notes": "- Router Offset: the picture of the tool sits closer to its name.\n- Router Offset: warnings are now a yellow sign beside the tool's diameter, only there when something needs a look. Point at it to read them.\n- Router Offset: only the feed that's used is shown. Ramp Feed for a ramp or an arc, Plunge Feed for a straight plunge.\n- Router Offset: a shape with less room gets as many holding tabs as fit, with no message.\n- Router Offset: tab types are now called Smooth Flat Top and Ramp Flat Top, every name starts each word with a capital, and headings no longer say which tool they're for.\n- Router Offset: what's in each box is centred.\n- Router Offset: Tab goes from one setting to the next and round again. A number is ready to type over, and a list opens by itself.\n- Router Offset: the arrow keys tick and untick boxes, switch between buttons and move through a list. Space or the left arrow picks from a list.\n- No more suggestions of numbers typed before, anywhere in the program.\n- Settings, Updates: the choices are now called Live Version and Beta Testing. Yours stays as it was.",
+ "pub_date": "2026-12-23T19:28:55Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHV6dE41YmZWbVljMFJGa3hPMWRwSFNUZmVNMmh4SmVLNGxEMjNLYmlSWVRCTHdGL2VianN3OTRENXRrVEZWZXF5eEtkUWljTkNDSVl4TDE1NUZCVFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2MjYyCWZpbGU6QVRMQVMgQ0FNXzEuMC43KzlfeDY0LXNldHVwLmV4ZQpKM0RJL29kWGtITlc2NlBZQVZqT0Y3aU5wcVF6MVk0WWFtNklETWIzdXhGQnRRNjJudHhWLy9DWmEwSVpGenZ3TzhDNndRbTYwbkJIV29LM2xxaE1BQT09Cg==",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.7i/ATLAS-CAM-1.0.7i-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNG4yM1dFL3ZMY3Zwd0tySWd5U0JOQk1qZW9tWHdCMFZHQ3FWbmVpZUttRnZGUi9yWElVT3J2ZFMrVTE2NCtVMUtTTDA0SFludkhqTGkrZDRoalRWQlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU0MTI5CWZpbGU6QVRMQVMgQ0FNXzEuMC44X3g2NC1zZXR1cC5leGUKMWdpZVV3L1VXR21QaHdLTEJQZ3M5Z0p1cWtxaXBSTW9UeW1sTi90V0svakxjNFZYeTd5UEZqbDM2T0RFUEFwWHQzTmMrb0dCeUlhbFRldTVwNDJ4QWc9PQo=",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.8/ATLAS-CAM-1.0.8-update.exe"
   }
  }
 }
