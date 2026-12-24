@@ -1,11 +1,11 @@
 {
- "version": "1.0.11",
- "notes": "- A new job starts with no sheet. A window in the middle asks for the first one: its name, size, material and thickness. Settings, Sheets can bring back the old way.\n- With Plate on, right-click a sheet to duplicate or delete it.\n- Simulate shows the sheet on a router table, with a spoil board, vacuum plate, rails, valves and dial. X and Y are engraved in the spoil board. The View button can turn it off.\n- New toolpath colours: male blue, female red, engraving and on the line orange, entries magenta, exits purple.\n- Entries and exits say Entry and Exit, in a shade of their own colour.\n- Double-click an empty spot of the drawing to leave Edit Entry/Exit, holding tabs, or a toolpath window. In a window that's the same as Cancel.\n- The picture for Same As Entry shows what the router really does on the way out.\n- The G-code hasn't changed.",
- "pub_date": "2026-12-24T13:21:39Z",
+ "version": "1.0.12",
+ "notes": "- This one changes the G-code. Every Router Offset with the exit Same As Entry, which is the usual one, now leaves differently. Try it on scrap first.\n- Same As Entry really copies the entry. The tool leaves the way it came in, over the same length, sloping up to the top of the sheet as it goes. Before, it lifted straight up or only turned off the edge a little.\n- With an entry angle of 0\u00b0, it goes on along the cut while it slopes up, and stays above holding tabs. With any other angle, or an arc, it leaves on the waste side, and shorter where there isn't the room.\n- After a straight plunge it still goes straight up. The other exit types haven't changed.\n- The picture and the words for Same As Entry show the new way out.",
+ "pub_date": "2026-12-24T13:37:39Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHJRWFlvemlJWTVlSyt1bTArNjB6QkFOcks1bGwySlMzOXdSNHdjc3QwMXdYcEoyNWFlWWRjY1hLOGZxZXVXQlhJR3BTK0xBM05SWVUzQTNZODlENXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4NDkzCWZpbGU6QVRMQVMgQ0FNXzEuMC4xMV94NjQtc2V0dXAuZXhlCmxSd3Z6akFQdWd5cUdOdUQ2Z0Fib3MyL2NSYkNLWTNFSjNEMGJPbnN2QXc3TC9DWFBjLzBnTFVXRWdoeVcwL2pmbDZyQkpJQmNXMDRKVmtheXc2Y0NnPT0K",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.11/ATLAS-CAM-1.0.11-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNG5Sc1JlUXZFbmxRN0FIMGh0RzZBZW1Yb1UxK3Jma3pGNi9SVjZnZkJld25YdElGQnh2OTdkenpxNzJsVWtRRTlWVHFJWVVvcGxYRmpCTjRGWUZkQUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE5NDU0CWZpbGU6QVRMQVMgQ0FNXzEuMC4xMl94NjQtc2V0dXAuZXhlCkR3cithMjlRbWpnc2d1bGpGQVk5Y2dyQmFTOWNzMFoxMkx3OTJac21Lb3RCakZybUt2bzZtSURzRE12eGN3T2ZqTGlNYXpxUXF0REFiZGc1TUw4aER3PT0K",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.12/ATLAS-CAM-1.0.12-update.exe"
   }
  }
 }
