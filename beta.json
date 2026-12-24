@@ -1,11 +1,11 @@
 {
- "version": "1.0.10",
- "notes": "- Drawings are read by new code, written from scratch for ATLAS CAM. AI, PDF, DXF and SVG files should come in exactly as before.\n- A damaged drawing with a line that ends impossibly far away no longer freezes the import. That line is left out, and a note says so.\n- About is shorter, and ATLAS CAM has its own licence.",
- "pub_date": "2026-12-24T02:26:16Z",
+ "version": "1.0.11",
+ "notes": "- A new job starts with no sheet. A window in the middle asks for the first one: its name, size, material and thickness. Settings, Sheets can bring back the old way.\n- With Plate on, right-click a sheet to duplicate or delete it.\n- Simulate shows the sheet on a router table, with a spoil board, vacuum plate, rails, valves and dial. X and Y are engraved in the spoil board. The View button can turn it off.\n- New toolpath colours: male blue, female red, engraving and on the line orange, entries magenta, exits purple.\n- Entries and exits say Entry and Exit, in a shade of their own colour.\n- Double-click an empty spot of the drawing to leave Edit Entry/Exit, holding tabs, or a toolpath window. In a window that's the same as Cancel.\n- The picture for Same As Entry shows what the router really does on the way out.\n- The G-code hasn't changed.",
+ "pub_date": "2026-12-24T13:21:39Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGdwejVYNXpXNVU0c1UzMGxGLzFmMjdQcHVlVEtTOEpOZUhVQk8zTS95bEdKQU9nR0ZIWGNFa0EwSkZtZFcwSzZETmEyc0c2eWtoRk5nTGlTaGt5eWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5MTcwCWZpbGU6QVRMQVMgQ0FNXzEuMC4xMF94NjQtc2V0dXAuZXhlCm1NeWd3aW14MDBYWjFtRkh0di80c2NuV1NvTWR1RXc2cE85elhPcFB1NkIwUHlTVjZ5ZDdtYndLb1dsMzRsMFFUOEtDRHliTWhhZGxjdjFWdC9zQkJBPT0K",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.10/ATLAS-CAM-1.0.10-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHJRWFlvemlJWTVlSyt1bTArNjB6QkFOcks1bGwySlMzOXdSNHdjc3QwMXdYcEoyNWFlWWRjY1hLOGZxZXVXQlhJR3BTK0xBM05SWVUzQTNZODlENXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4NDkzCWZpbGU6QVRMQVMgQ0FNXzEuMC4xMV94NjQtc2V0dXAuZXhlCmxSd3Z6akFQdWd5cUdOdUQ2Z0Fib3MyL2NSYkNLWTNFSjNEMGJPbnN2QXc3TC9DWFBjLzBnTFVXRWdoeVcwL2pmbDZyQkpJQmNXMDRKVmtheXc2Y0NnPT0K",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.11/ATLAS-CAM-1.0.11-update.exe"
   }
  }
 }
