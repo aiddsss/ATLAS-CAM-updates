@@ -1,11 +1,11 @@
 {
- "version": "1.0.12",
- "notes": "- This one changes the G-code. Every Router Offset with the exit Same As Entry, which is the usual one, now leaves differently. Try it on scrap first.\n- Same As Entry really copies the entry. The tool leaves the way it came in, over the same length, sloping up to the top of the sheet as it goes. Before, it lifted straight up or only turned off the edge a little.\n- With an entry angle of 0\u00b0, it goes on along the cut while it slopes up, and stays above holding tabs. With any other angle, or an arc, it leaves on the waste side, and shorter where there isn't the room.\n- After a straight plunge it still goes straight up. The other exit types haven't changed.\n- The picture and the words for Same As Entry show the new way out.",
- "pub_date": "2026-12-24T13:37:39Z",
+ "version": "1.0.13",
+ "notes": "- Simulate: the vacuum valves and dial are now at the X0 end of the router table.\n- Simulate: the router table can be a set size, like 4000 x 2000 mm, instead of fitting the sheet. It's in Settings, Simulate, with the length and width under it (500 to 12000 mm each way).\n- Simulate: at a set size, the X and Y scales carry on to the end of the table.\n- Simulate: longer tables get more feet, evenly spaced and never more than 2.5 m apart.\n- The G-code hasn't changed.",
+ "pub_date": "2026-12-25T00:08:13Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNG5Sc1JlUXZFbmxRN0FIMGh0RzZBZW1Yb1UxK3Jma3pGNi9SVjZnZkJld25YdElGQnh2OTdkenpxNzJsVWtRRTlWVHFJWVVvcGxYRmpCTjRGWUZkQUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE5NDU0CWZpbGU6QVRMQVMgQ0FNXzEuMC4xMl94NjQtc2V0dXAuZXhlCkR3cithMjlRbWpnc2d1bGpGQVk5Y2dyQmFTOWNzMFoxMkx3OTJac21Lb3RCakZybUt2bzZtSURzRE12eGN3T2ZqTGlNYXpxUXF0REFiZGc1TUw4aER3PT0K",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.12/ATLAS-CAM-1.0.12-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNHEwUndEa2d3Vm5NQlc2ZTduTmV1bzdld2NWMkwwMi84ck1lN3M2cnlqZDBwaDRqcFRJQXkzNDVDV2xyYUpsamd1YTB2a09SV0QyTGR3NDBNTGJycWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU3Mjg2CWZpbGU6QVRMQVMgQ0FNXzEuMC4xM194NjQtc2V0dXAuZXhlCm9NSkZwR0ZuUmo3WFdTZmE1ZUNDOTdzMnRLU0JXMEhuRDIyMEl6WHNadyt0QTRTN1NvVldaSDk5MWlDM29EQ3UyY3pYcmtVS2FJQng2TlZOcGZQMEF3PT0K",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.13/ATLAS-CAM-1.0.13-update.exe"
   }
  }
 }
