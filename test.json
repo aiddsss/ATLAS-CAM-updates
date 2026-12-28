@@ -1,11 +1,11 @@
 {
- "version": "1.0.15+1",
- "notes": "- Moving a lot of parts at once is much smoother, also with all their toolpaths showing.\n- When more than 300 parts hang off their sheets, all of them stay in sight now. Before, the rest weren\u2019t drawn.",
- "pub_date": "2026-12-28T21:55:16Z",
+ "version": "1.0.16",
+ "notes": "- Fewer toolpath buttons. Contour is Router Offset and Engraving in one: set Side to Male, Female or Engrave. Pocket is Island Fill and Hatch Fill in one: pick either with Fill Type. Drill Centers is called Holes.\n- Your jobs, strategies and layer rules all still work, and only their names on the screen change. Strategies for both kinds are in the one list, and picking one sets the side or the fill too.\n- A part that\u2019s already cut out can be engraved as well: select it and press Contour again.\n- Holding tabs now work with Side set to Engrave, once the cut is deeper than the top of the tab. Before, they could be set but none were cut. This changes the G-code of cuts that had them set.\n- A line engraved right through the sheet now waits until everything inside it is cut. Before, the part could come loose first.\n- Settings that did nothing on Engrave don\u2019t show there any more.",
+ "pub_date": "2026-12-28T22:59:40Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNG4wK3hLZUd6d211L2lia0pITmluVDVudWFiSjREZXk1WUpDR1M4eUVZK2ltV1ozaUFVY05lYnB1Mk1vMTBTWVd3NVk5bEhjYWVyUVVCZ3hEOTJtand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk0OTA4CWZpbGU6QVRMQVMgQ0FNXzEuMC4xNSsxX3g2NC1zZXR1cC5leGUKYStvNmJ4Y1dwWmVZNys4OC9ZeGVHUnY3L3I4M1VsVzl6dkRhMUltM3lQMnQ2dWhWQVJrbEdiNTM0bmJKV1NudkM2VTB0TDVUc3BXbTlma2tZNHZVQlE9PQo=",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.15a/ATLAS-CAM-1.0.15a-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGlseDFmL0pTT2NsUHpTZnd6ZThuUFNZK1Q0R25IK3VtRkh4RElUdUFjNUV2OUxHVkx2RldpYWE2VG1VOG5hejhyTWdsWkltMmExVE5oODRYd3FadUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk4NzY4CWZpbGU6QVRMQVMgQ0FNXzEuMC4xNl94NjQtc2V0dXAuZXhlCnZsV1ZpamJPUW5ZdGdRYnVTNUhUQkVzY1lNRG80LzBGVTJDTnlvTHhXUFpnTHV1ZzF2NGtlNzk3Z0RrMFRjOWMyY3YzRGQ0TGFiejZZbzh3SWNHc0NRPT0K",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.16/ATLAS-CAM-1.0.16-update.exe"
   }
  }
 }
