@@ -1,11 +1,11 @@
 {
- "version": "1.0.15",
- "notes": "- Island Fill: when a second tool is set a little deeper than the first, it now cuts the whole floor to that depth. Before, the middle could be left up to 0.5 mm too high.\n- Toolpaths are worked out about 5 times quicker, and Router Offset on many letters far more than that. Being quicker changes nothing in the G-code.\n- Big jobs are smoother: moving around the drawing, selecting, nudging and Undo.\n- Making and checking the G-code is quicker, most of all on big sheets.\n- Drawings import about 3 times quicker.\n- Simulate opens sooner, and going back in time is quicker on slower computers.\n- Scan Sheets traces photos about 4 times quicker.\n- Nest often finds a shorter layout in the same time.\n- Uses less memory when toolpaths are changed many times.\n- Fixed: after undoing twice, a part's outline could be drawn in the wrong place.\n- Fixed: a shape you pointed at could stay lit up.",
- "pub_date": "2026-12-28T15:16:08Z",
+ "version": "1.0.15+1",
+ "notes": "- Moving a lot of parts at once is much smoother, also with all their toolpaths showing.\n- When more than 300 parts hang off their sheets, all of them stay in sight now. Before, the rest weren\u2019t drawn.",
+ "pub_date": "2026-12-28T21:55:16Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNG80SXNwTXVaTU5QTk1WdGdSTE1MQ0MxU3ZsY1R2c053cnBJSS8yb214TjBOWi9LaDVaZzFOL3NQMjVLQzFrYVovY0gvNy9DMk9CQnFlekFBOVVSVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwOTYxCWZpbGU6QVRMQVMgQ0FNXzEuMC4xNV94NjQtc2V0dXAuZXhlCmpkU3V2YzBmTVdMUXdpaTNzT1JvemJFMjc0cUpBN3EyRm9nVk5XaW9ocWl5RmNDSDRySHNJSzlkQXBIWisyWnhWdDFYV2hsNUtJYkNpS0UyU3RoNEJBPT0K",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.15/ATLAS-CAM-1.0.15-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNG4wK3hLZUd6d211L2lia0pITmluVDVudWFiSjREZXk1WUpDR1M4eUVZK2ltV1ozaUFVY05lYnB1Mk1vMTBTWVd3NVk5bEhjYWVyUVVCZ3hEOTJtand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk0OTA4CWZpbGU6QVRMQVMgQ0FNXzEuMC4xNSsxX3g2NC1zZXR1cC5leGUKYStvNmJ4Y1dwWmVZNys4OC9ZeGVHUnY3L3I4M1VsVzl6dkRhMUltM3lQMnQ2dWhWQVJrbEdiNTM0bmJKV1NudkM2VTB0TDVUc3BXbTlma2tZNHZVQlE9PQo=",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.15a/ATLAS-CAM-1.0.15a-update.exe"
   }
  }
 }
