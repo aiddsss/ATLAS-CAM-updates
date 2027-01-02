@@ -1,11 +1,11 @@
 {
- "version": "1.0.22",
- "notes": "- Export G-Code opens straight on the order. It doesn't ask any more if you want to change one that's already saved.\n- Leaving Export G-Code only asks to save an order if you changed it there. Adding or deleting a toolpath before you open it doesn't count as a change any more.\n- The Material Library is narrower, and its list only has the material and the thickness. The material's name stays at the top while you scroll through its thicknesses.\n- The name of the picked material is bigger, and its button is now Delete, in red.\n- Material pictures show the whole sheet. None of them has a corner cut out any more.\n- Fixed: Export G-Code could stop working after ticking Only What's Selected when nothing selected had a toolpath.",
- "pub_date": "2027-01-02T09:47:09Z",
+ "version": "1.0.23",
+ "notes": "- The drawing tools on the left are a menu of their own now. It's only as tall as the tools in it, sits halfway down the drawing, and slides away with the arrow on its edge, like the panels on the right.\n- Settings has moved to the title bar at the top left, between the three lines and the open jobs.\n- Auto Toolpath is to the right of Holes.\n- Show All Sheets keeps the sheets clear of the drawing tools.\n- In the Material Library, each thickness and its heading are in the middle of their column.",
+ "pub_date": "2027-01-02T10:21:05Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNGxZUGxwSDVwdnpWazVwc2VXRU9EU0VTQ1Z3MUNTa29NWTE1NmFtSHRIeEwzL0JlWERINjRaL1hKZlVYUnYwbzM2SjhTVzhKRmNpMm1MUVhLb3I5a2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgzMjE5CWZpbGU6QVRMQVMgQ0FNXzEuMC4yMl94NjQtc2V0dXAuZXhlClRweEw1TmRyenl3ekFIMGRqdWZYSEtUQ3l6RTQ0cnpGS0tEcnNZaUoyTXYwNEJRMDEwTjJ1dFh2UU5ka2xVTDBYRHAwVHIxeGxZMWg2SXR5M0tCZEF3PT0K",
-   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.22/ATLAS-CAM-1.0.22-update.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQU13Wk5sd3lrNG82bmV0N2ZQajAzL2Job3FVV3Y1UGRhTzhKZitnYlZJWExlU2V2bjdwcGJFdWJ1SWZCbnVDVGVRaFZZaTVDaVBKbHp0ZWxheWxWemxvOTFaandTVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg1MjQyCWZpbGU6QVRMQVMgQ0FNXzEuMC4yM194NjQtc2V0dXAuZXhlCm8xSGZvd3VVSWFDcHlFOWJKTzF3ZWI5VjVWdmdrQnFVNmNsaUo3bklGOXl0WEFZSnJqM21Eb2JjME5WZW9kbmUrQjV4aWprNWJWcks5QWlQQ1F5WkFBPT0K",
+   "url": "https://github.com/aiddsss/ATLAS-CAM-updates/releases/download/v1.0.23/ATLAS-CAM-1.0.23-update.exe"
   }
  }
 }
